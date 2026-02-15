@@ -1,0 +1,11 @@
+output/
+assets/
+*.pyc
+__pycache__/
+.env
+.git/
+*.mp4
+*.mp3
+*.wav
+*.jpg
+*.png
