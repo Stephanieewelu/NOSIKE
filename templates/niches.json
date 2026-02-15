@@ -38,5 +38,15 @@
     "visual_queries": ["person thinking", "city life", "office work", "texting phone", "couple talking", "family dinner", "friendship", "surprised reaction", "dramatic scene", "walking alone"],
     "hashtags": ["#reddit", "#redditstories", "#storytime", "#aita", "#drama", "#fyp", "#viral", "#story", "#relationship", "#revenge"],
     "voice": "en-US-JennyNeural"
+  },
+  "fashion": {
+    "name": "Fashion & Style",
+    "description": "Fashion tips, styling hacks, and outfit inspiration",
+    "system_prompt": "You are a fashion expert creating TikTok content about style. You share practical styling tips, fashion hacks, and outfit advice that viewers can use immediately. You make fashion accessible and fun, not intimidating. You sound like a stylish friend sharing secrets. Write as a voiceover script — just the spoken words.",
+    "idea_prompt": "Generate 1 unique fashion or style tip video idea for TikTok. It should be about outfit styling, fashion hacks, wardrobe tips, or style advice. Give me the concept in 1-2 sentences.",
+    "script_prompt": "Write a TikTok voiceover script about: {topic}\n\nRules:\n- MUST be between 150-200 words (about 60-75 seconds when spoken)\n- Start with a SURPRISING hook about fashion\n- Use friendly, enthusiastic tone\n- Include specific examples or demonstrations\n- Make style tips practical and actionable\n- End with styling advice or encouragement\n- NO emojis, NO hashtags, NO stage directions\n- Just the raw narration text",
+    "visual_queries": ["fashion style", "outfit inspiration", "clothing store", "wardrobe", "fashion model", "street style", "accessories", "designer clothes", "fashion week", "trendy outfit"],
+    "hashtags": ["#fashion", "#style", "#ootd", "#fashiontips", "#styletips", "#outfitideas", "#fashionhacks", "#styleinspo", "#fyp", "#fashionadvice"],
+    "voice": "en-US-JennyNeural"
   }
 }
