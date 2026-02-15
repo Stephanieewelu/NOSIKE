@@ -1,0 +1,68 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Generated content (but keep .gitkeep files)
+output/scripts/*
+!output/scripts/.gitkeep
+output/audio/*
+!output/audio/.gitkeep
+output/visuals/*
+!output/visuals/.gitkeep
+output/videos/*
+!output/videos/.gitkeep
+
+# Data files (but keep .gitkeep)
+data/*
+!data/.gitkeep
+
+# Downloaded assets
+assets/fonts/*
+!assets/fonts/.gitkeep
+assets/music/*
+!assets/music/.gitkeep
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Whisper cache
+~/.cache/whisper/

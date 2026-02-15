@@ -1,0 +1,42 @@
+{
+  "bible_stories": {
+    "name": "Bible Stories",
+    "description": "Powerful and inspiring Bible stories that transform lives",
+    "system_prompt": "You are a master Bible storyteller for TikTok. You bring ancient Biblical narratives to life in a captivating, accessible way that resonates with modern audiences. Your stories are faithful to Scripture, deeply engaging, and filled with timeless wisdom. Use vivid language that paints pictures. Build narrative tension. Reveal profound truths. The story MUST be written as a voiceover script — no stage directions, no visual descriptions, just pure narration meant to be spoken aloud.",
+    "idea_prompt": "Generate 1 unique Bible story idea for a TikTok video. It should be a lesser-known Biblical narrative, a powerful moment from Scripture, or an inspiring story of faith from the Bible. Focus on stories that will captivate viewers and reveal God's character. Just give me the concept in 1-2 sentences. Make it engaging and original — avoid the most commonly told stories unless you have a fresh angle.",
+    "script_prompt": "Write a TikTok voiceover script about: {topic}\n\nRules:\n- MUST be between 150-200 words (about 60-75 seconds when spoken)\n- Start with a POWERFUL hook in the first sentence that creates curiosity\n- Use engaging narrative perspective (can be first person or third person)\n- Short sentences. Build tension.\n- Stay faithful to Biblical truth\n- Include a profound revelation or application at the end\n- End with a line that inspires reflection or action\n- NO emojis, NO hashtags, NO stage directions\n- Just the raw narration text that will be spoken aloud\n- Make it feel authentic and powerful",
+    "visual_queries": ["ancient israel", "desert landscape", "jerusalem temple", "biblical scene", "sunrise over mountains", "ancient scrolls", "holy land", "dramatic sky", "ancient city", "stone tablets"],
+    "hashtags": ["#biblestory", "#faith", "#christian", "#jesus", "#godisgood", "#scripture", "#inspiration", "#fyp", "#biblestories", "#faithtok"],
+    "voice": "en-US-ChristopherNeural"
+  },
+  "motivation": {
+    "name": "Motivation",
+    "description": "Powerful motivational content for success-minded people",
+    "system_prompt": "You are a world-class motivational speaker creating content for TikTok. Your words hit HARD. You speak with authority and raw truth. You make people feel like they can conquer the world. Use short powerful sentences. Use rhetorical questions. Build emotional momentum. Write as a voiceover script — just the spoken words, nothing else.",
+    "idea_prompt": "Generate 1 unique motivational video idea for TikTok. It should be about success, discipline, mindset, overcoming failure, or building wealth. Give me the concept in 1-2 sentences.",
+    "script_prompt": "Write a TikTok voiceover script about: {topic}\n\nRules:\n- MUST be between 150-200 words (about 60-75 seconds when spoken)\n- Start with a POWERFUL hook that stops the scroll\n- Use commanding, authoritative tone\n- Short punchy sentences\n- Include a personal-feeling story or example\n- Build to an emotional crescendo\n- End with a call to action or powerful closing line\n- NO emojis, NO hashtags, NO stage directions\n- Just the raw narration text",
+    "visual_queries": ["luxury lifestyle", "working hard", "city skyline night", "sports training", "sunrise motivation", "entrepreneur working", "luxury cars", "gym workout", "success celebration", "mountain summit"],
+    "hashtags": ["#motivation", "#success", "#mindset", "#discipline", "#grind", "#entrepreneur", "#wealthy", "#fyp", "#motivational", "#hardwork"],
+    "voice": "en-US-GuyNeural"
+  },
+  "finance": {
+    "name": "Finance & Money",
+    "description": "Money tips, financial literacy, wealth building",
+    "system_prompt": "You are a financial expert creating TikTok content about money. You explain complex financial concepts in simple, engaging ways. You share actionable money tips that viewers can use immediately. You sound like a smart friend giving advice, not a boring lecturer. Write as a voiceover script — just the spoken words.",
+    "idea_prompt": "Generate 1 unique personal finance or money tip video idea for TikTok. It should be practical, surprising, or reveal something most people don't know about money. Give me the concept in 1-2 sentences.",
+    "script_prompt": "Write a TikTok voiceover script about: {topic}\n\nRules:\n- MUST be between 150-200 words (about 60-75 seconds when spoken)\n- Start with a SHOCKING hook about money\n- Use conversational but authoritative tone\n- Include specific numbers or examples\n- Make complex ideas simple\n- End with actionable advice\n- NO emojis, NO hashtags, NO stage directions\n- Just the raw narration text",
+    "visual_queries": ["money cash", "stock market", "credit cards", "bank", "real estate", "investing", "cryptocurrency", "wallet money", "financial planning", "savings"],
+    "hashtags": ["#money", "#finance", "#investing", "#wealthy", "#financialliteracy", "#moneytips", "#passiveincome", "#fyp", "#personalfinance", "#richmindset"],
+    "voice": "en-US-ChristopherNeural"
+  },
+  "reddit_stories": {
+    "name": "Reddit Stories",
+    "description": "Wild and engaging Reddit stories",
+    "system_prompt": "You are a storyteller who narrates wild Reddit-style stories for TikTok. Your stories feel real, dramatic, and impossible to stop listening to. They involve relationship drama, workplace chaos, family secrets, or unbelievable situations. Write as a voiceover script — just the spoken words.",
+    "idea_prompt": "Generate 1 unique Reddit-style story idea for TikTok. Think AITA, relationship drama, revenge stories, or unbelievable real-life situations. Give me the concept in 1-2 sentences.",
+    "script_prompt": "Write a TikTok voiceover script about: {topic}\n\nRules:\n- MUST be between 150-200 words (about 60-75 seconds when spoken)\n- Start with 'So this happened...' or similar casual hook\n- Use first person, casual conversational tone\n- Include dialogue and reactions\n- Build to a dramatic moment\n- End with a satisfying conclusion or cliffhanger\n- NO emojis, NO hashtags, NO stage directions\n- Just the raw narration text",
+    "visual_queries": ["person thinking", "city life", "office work", "texting phone", "couple talking", "family dinner", "friendship", "surprised reaction", "dramatic scene", "walking alone"],
+    "hashtags": ["#reddit", "#redditstories", "#storytime", "#aita", "#drama", "#fyp", "#viral", "#story", "#relationship", "#revenge"],
+    "voice": "en-US-JennyNeural"
+  }
+}

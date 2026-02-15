@@ -1,0 +1,11 @@
+edge-tts==6.1.12
+moviepy==1.0.3
+openai-whisper==20231117
+Pillow==10.4.0
+requests==2.32.3
+python-dotenv==1.0.1
+apscheduler==3.10.4
+rich==13.7.1
+pydub==0.25.1
+numpy==1.26.4
+ollama==0.3.3
